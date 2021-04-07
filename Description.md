@@ -4,12 +4,12 @@ pruning large applications and their dependencies.
 The main idea behind _partial evaluation_ is to take a program `P` and
 a subset of inputs `I` (called _deployment context_) and produce a new
 _specialized_ program `P'` (called  _residual_ program) such that
-`P' = P(I)` where `P'` is typically faster or smaller than the
+`P' = P(I)`, where `P'` is typically faster or smaller than the
 original program `P`.
 
 OCCAM has the following unique combination of features:
 
-- Specializes an application and libraries by applying inter-modular
+- Specialize an application and libraries by applying inter-modular
   specialization. This allows libraries to be specialized with respect
   to a particular application but still being reusable for other
   similar applications. 
@@ -50,10 +50,7 @@ The output of OCCAM is the set of specialized LLVM modules for both
 the application and the set of libraries.
 
 
-OCCAM implements the following high-level algorithm described in
-this
-[paper](http://www.csl.sri.com/users/gehani/papers/SAC-2015.Winnow.pdf):
-
+OCCAM implements the following high-level algorithm:
 
 ```
 1. perform configuration priming on the LLVM module that contains main
