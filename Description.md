@@ -114,7 +114,7 @@ programs. Unfortunately, these techniques struggle with code that
 processes inputs (see `parse_input` above) since it typically consists
 of complex loops for which precise, non-disjunctive loop invariants do
 not exist and requires complex string reasoning among other
-challenges. The solution adopted in OCCAM to mitigate these problems
+challenges. The solution adopted by OCCAM to mitigate these problems
 is to combine static analysis with dynamic analysis while keeping its
 soundness guarantees.
 
