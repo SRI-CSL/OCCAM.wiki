@@ -91,9 +91,9 @@ the generation of precise module interfaces.
 
 This component performs partial evaluation of each module separately. It consists of two main parts:
 
-- Optimization: simplify and remove dead code. This step relies heavily on LLVM's own transformations and the abstract interpreter [clam](https://github.com/seahorn/crab-llvm).
+- **Optimization**: _simplify and remove dead code_. This step relies heavily on LLVM's own transformations and the abstract interpreter [clam](https://github.com/seahorn/crab-llvm).
 
-- Specialization: replace functions with specialized versions if constant values are known for parameters. This step can create new optimization opportunities but it is applied selectively to avoid creating code bloat. OCCAM provides several _specialization policies_ that can be selected from by the user.
+- **Specialization**: _replace functions with specialized versions if constant values are known for parameters_. This step can create new optimization opportunities but it is applied selectively to avoid creating code bloat. OCCAM provides several _specialization policies_ that can be selected from by the user.
 
 ## Inter-module Specialization ##
 
