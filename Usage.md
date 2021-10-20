@@ -19,7 +19,7 @@ This may require sudo privileges.
 Either way, you can now use `slash`:
 
 ```
-slash [--work-dir=<dir>]  [--force] [--no-strip] [--intra-spec-policy=<type>] [--inter-spec-policy=<type>] [--use-pointer-analysis] [--enable-config-prime] <manifest>
+slash [--work-dir=<dir>]  [--force] [--no-strip] [--intra-spec-policy=<type>] [--inter-spec-policy=<type>] [--use-pointer-analysis] [--enable-config-prime] [--config-prime-spec-only-globals] <manifest>
 ```
 
 where 
@@ -33,7 +33,7 @@ The value `none` will prevent any intra- or inter-module specialization. The val
 The option `use-pointer-analysis` enables a more precise call graph and allows specialization of parameters whose values are function
 addresses.
 
-The option `enable-config-prime` enables a customized version of the LLVM interpreter to perform dynamic analysis for propagating and capturing more precise deployment context information.
+The option `enable-config-prime` enables a customized version of the LLVM interpreter to perform dynamic analysis for propagating and capturing more precise deployment context information. The option `config-prime-spec-only-globals` ensures that Configuration Priming only specializes using only constants stored in global variables. 
 
 To function correctly, `slash` calls LLVM tools, such as `opt` and `clang++`. These should be available in your `PATH`, and be the
 currently supported version (10.0). Like `wllvm`, `slash` will pay attention to the environment variables `LLVM_OPT_NAME` and
