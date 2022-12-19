@@ -12,7 +12,6 @@
 
 # Papers #
 
-- This
+- This ACM SAC 2015
   [paper](http://www.csl.sri.com/users/gehani/papers/SAC-2015.Winnow.pdf) describes
-  the original design of OCCAM. The tool has been significantly
-  improved since then.
+  the original design of OCCAM. The current version of the tool is explained in this ACM Queue 2022 [paper](http://www.csl.sri.com/users/gehani/papers/Queue-2022.OCCAMv2.pdf).
