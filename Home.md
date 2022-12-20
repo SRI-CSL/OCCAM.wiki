@@ -12,6 +12,5 @@
 
 # Papers #
 
-- This ACM SAC 2015
-  [paper](http://www.csl.sri.com/users/gehani/papers/SAC-2015.Winnow.pdf) describes
-  the original design of OCCAM. The current version of the tool is explained in this ACM Queue 2022 [paper](http://www.csl.sri.com/users/gehani/papers/Queue-2022.OCCAMv2.pdf).
+- Gregory Malecha, Ashish Gehani, and Natarajan Shankar, **Automated Software Winnowing**, _30th ACM Symposium on Applied Computing (SAC)_, 2015. [[PDF](http://www.csl.sri.com/users/gehani/papers/SAC-2015.Winnow.pdf)]
+- Jorge Navas and Ashish Gehani, **OCCAMv2: Combining Static and Dynamic Analysis for Effective and Efficient Whole Program Specialization**, _ACM Queue_, Vol. 20(5), 2022. [[PDF](http://www.csl.sri.com/users/gehani/papers/Queue-2022.OCCAMv2.pdf)]
